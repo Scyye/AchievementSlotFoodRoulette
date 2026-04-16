@@ -1,0 +1,7 @@
+name: AchievementSlotFoodRoulette
+version: '1.0'
+main: dev.scyye.achievementSlotFoodRoulette.AchievementSlotFoodRoulette
+api-version: '1.21'
+prefix: ZANY
+authors: [ Scyye, Dark_Joe ]
+description: lmao
